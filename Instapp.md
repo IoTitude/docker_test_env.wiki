@@ -1,5 +1,5 @@
-## Test project
-This example project has three items: Unit-testing, Build and Robot testing.
+# Instapp project
+This project has three items: Unit-testing, Build and Robot testing.
 
 * Go to jenkins and create a new item named Build.
 * Select Restrict where this project can be run and use the label you gave while creating the slave.  
