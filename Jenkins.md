@@ -22,3 +22,9 @@ Use docker-compose.yml to run Jenkins from ready docker images. It uses:
 * [iotitude/jenkins-nginx](https://hub.docker.com/r/iotitude/jenkins-nginx/)
 
 To launch Jenkins in Rancher, use jenkins/rancher_docker-compose.yml.
+
+## View Robot Framework results in Jenkins
+Run this in Jenkins Script Console to get Robot Framework output files working:
+```
+System.setProperty("hudson.model.DirectoryBrowserSupport.CSP","sandbox allow-scripts; default-src 'none'; img-src 'self' data: ; style-src 'self' 'unsafe-inline' data: ; script-src 'self' 'unsafe-inline' 'unsafe-eval' ;")
+```
