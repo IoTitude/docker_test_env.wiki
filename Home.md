@@ -8,3 +8,5 @@ Test bench uses a Jenkins slave container to launch specific testing containers.
 
 ## Sequence diagram
 ![](http://i.imgur.com/Au9rMEM.png)
+
+![](http://imgur.com/6gcASvt)
