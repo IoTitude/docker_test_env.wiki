@@ -1,6 +1,6 @@
 # Jenkins
 ## Build from dockerfiles
-This Jenkins setup uses four dockerfiles: Jenkins master, slave, data volume and nginx proxy.  
+This Jenkins setup uses four dockerfiles from IoTitude/Jenkins repository: Jenkins master, slave, data volume and nginx proxy.  
 
 If you want to pre install Jenkins plugins list them in jenkins/jenkins-master/plugins.txt
 
