@@ -1,5 +1,5 @@
 # Test slave
-We want the test slave to pull the image from a repository. That way we can do updates on our images from anywhere and the test slave always uses the latest version.  
+We want the test slave to pull the build/testing images from a repository. That way we can do updates on our images from anywhere and the test slave always uses the latest version.  
 
 The slave container has access to the hosts docker socket, so it can launch test containers on the host.
 
