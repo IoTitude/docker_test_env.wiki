@@ -34,3 +34,13 @@ Then open the project Github repository
 * Settings > Webhooks & Services > Add service Jenkins (Github)
 * http://JENKINSURL:PORT/github-webhook/
 
+## Project folder and Pipeline
+
+* Jenkins > New Item
+* Name the item and select Folder
+* Optionally set Display name and Health Metrics
+* Go to a job and select Move to folder
+* Open the folder and click the '+' button to add a view
+* Name the view and select Build Pipeline View
+* Layout: Based on upstream/downstream relationship
+* Select the initial job that starts the downstream pipeline
