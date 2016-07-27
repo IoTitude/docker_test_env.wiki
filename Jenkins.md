@@ -1,5 +1,12 @@
 # Jenkins
 
+## Plugins used (Dependencies and default plugins not listed)
+* [Build Pipeline Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Build+Pipeline+Plugin)
+* [Folders Plugin](https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Folders+Plugin)
+* [Robot Framework Plugin](http://wiki.jenkins-ci.org/display/JENKINS/Robot+Framework+Plugin)
+* [SSH Slaves Plugin](http://wiki.jenkins-ci.org/display/JENKINS/SSH+Slaves+plugin)
+* [Github Plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin)
+
 ## View Robot Framework results in Jenkins
 Run this in Jenkins Script Console to get Robot Framework output files working:
 ```
